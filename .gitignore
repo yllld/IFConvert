@@ -1,4 +1,5 @@
-artifacts/
+artifacts/*
+!artifacts/IFConvert-portable-win-x64.zip
 **/bin/
 **/obj/
 *.user
