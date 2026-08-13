@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <AssemblyName>ConverterIFC.Revit.2025</AssemblyName>
+    <RootNamespace>ConverterIFC.Revit</RootNamespace>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\Common\ExportApplication.cs" Link="ExportApplication.cs" />
+    <Compile Include="..\..\ConverterIFC.Core\JobContracts.cs" Link="JobContracts.cs" />
+    <Compile Include="..\..\ConverterIFC.Core\JobFileStore.cs" Link="JobFileStore.cs" />
+    <PackageReference Include="Revit_All_Main_Versions_API_x64" Version="2025.0.0" PrivateAssets="all" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,12 @@
+IFConvert third-party notices
+
+OpenMcdf 3.1.4
+Copyright (c) Federico Blaseotto, Jeremy Powell, and OpenMcdf contributors.
+Licensed under the Mozilla Public License 2.0 (MPL-2.0).
+Project source: https://github.com/ironfede/openmcdf
+License text: https://www.mozilla.org/MPL/2.0/
+
+IFConvert uses the unmodified OpenMcdf library to read the BasicFileInfo
+stream from Revit compound files. OpenMcdf is bundled into the portable
+executable. The OpenMcdf source code remains available from the project URL
+above under the MPL-2.0 license.
